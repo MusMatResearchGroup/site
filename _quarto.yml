@@ -51,6 +51,8 @@ website:
         menu:
           - href: 'series/vol-1.qmd'
             text: 'Vol. 1 - Schoenberg: Music and Theory'
+          - href: 'series/vol-2.qmd'
+            text: 'Vol. 2 - Ten Years of the MusMat Journal: Selected Papers'
       - href: journal/presentation.qmd
         text: Journal
       - href: contact.qmd

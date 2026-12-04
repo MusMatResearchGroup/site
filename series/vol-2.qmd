@@ -1,0 +1,21 @@
+---
+title: "Ten Years of the MusMat Journal: Selected Papers"
+toc: false
+---
+
+![](vol-2-cover.jpg){width=70% fig-align="center"}
+
+**Editors**: Carlos Almada, Daniel Moreira, Hugo Carvalho, and Liduino Pitombeira
+
+In 2016, the MusMat Research Group launched *MusMat: Brazilian Journal of Music and Mathematics*, the first journal devoted to this interdisciplinary field in Brazil and in the Americas. Over its first decade, the journal published articles on topics such as pitch, scales, and tuning systems, harmony and counterpoint, rhythm and meter, musical form and performance, acoustics and audio signal processing, algebra and combinatorics, geometry and graph theory, probability and information theory, computational music analysis and algorithmic composition, and the history, philosophy, and teaching of music and mathematics.
+
+This volume marks the tenth anniversary of the MusMat journal by bringing together eleven articles from its first decade, some of which have been updated by their authors for this edition. The selection reflects the breadth of questions and approaches that have shaped the journal, from mathematical studies of musical structures to the use of computational methods in analysis and composition. The book includes articles by **Dmitri Tymoczko**, **Robert Morris**, **Guerino Mazzola**, **Adolfo Maia Jr.**, **Igor L. Maia**, **David Clampitt**, **Jean-Pierre Briot**, **Gabriel Pareyon**, **Juan Sebastián Arias-Valero**, **Octavio Alberto Agustín-Aquino**, **Emilio Lluis-Puebla**, **Marcos da Silva Sampaio**, **Pauxy Gentil-Nunes**, **Peter beim Graben**, **Thomas Noll**, and **Scott Murphy**.
+
+Access the publication in PDF [here](Ten-Years-of-the-MusMat-Journal-MusMat-Series-2-2026.pdf).
+
+## Copyright
+This book is available under the license [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), which "*enables reusers to copy and distribute the material in any medium or format in unadapted form only, for noncommercial purposes only, and only so long as attribution is given to the creator*". More specifically, CC BY-NC-ND includes the following elements:
+
+- **BY**: credit must be given to the creator (in this case, the MusMat Research Group and the authors of the chapters).
+- **NC**: Only noncommercial uses of the work are permitted.
+- **ND**: No derivatives or adaptations of the work are permitted.
